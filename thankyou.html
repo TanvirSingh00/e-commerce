@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Thank You - Order Confirmation</title>
+  <link rel="icon" type="image/x-icon" href="images/H.png" />
+  <link rel="stylesheet" href="thankyou.css" />
+</head>
+<body>
+  <header>
+    <h1>Thank You for Your Purchase!</h1>
+  </header>
+
+  <main class="thankyou-container">
+    <div class="thankyou-message">
+      <h2>Your order has been successfully placed!</h2>
+      <p>We appreciate your business and will process your order shortly. You will receive an email confirmation soon.</p>
+    </div>
+
+    <div class="order-summary">
+      <h3>Order Summary</h3>
+      <ul>
+        <li>Order ID: #12345</li>
+        <li>Items: 3</li>
+        <li>Total: ₹2500</li>
+        <li>Shipping Address: 123 Street Name, City, Country</li>
+      </ul>
+    </div>
+
+    <div class="thankyou-actions">
+      <button onclick="window.location.href='men.html'" class="continue-shopping">Continue Shopping</button>
+      <button onclick="window.location.href='cart.html'" class="view-orders">View Orders</button>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-section">
+        <h2>The Handmade Store</h2>
+        <p class="tagline">Handmade with heart, from our hands to yours.</p>
+      </div>
+      <div class="footer-section">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Shop</a></li>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h3>Customer Service</h3>
+        <ul>
+          <li><a href="#">Shipping & Returns</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms & Conditions</a></li>
+          <li><a href="#">FAQs</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h3>Stay in Touch</h3>
+        <form class="newsletter">
+          <input type="email" placeholder="Your email" />
+          <button type="submit">Subscribe</button>
+        </form>
+        <div class="social-icons">
+          <a href="#"><img src="images/insta-removebg-preview.png" alt="Instagram" /></a>
+          <a href="#"><img src="images/yt.png" alt="Pinterest" /></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 The Handmade Store. All rights reserved.</p>
+      <div class="payment-icons">
+        <img src="images/vissa.png" alt="Visa" />
+        <img src="images/card.png" alt="Mastercard" />
+        <img src="images/upi.png" alt="UPI" />
+      </div>
+    </div>
+  </footer>
+
+  <script src="thankyou.js"></script>
+</body>
+</html>

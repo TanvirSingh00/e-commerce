@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Checkout - Handmade</title>
+  <link rel="icon" type="image/x-icon" href="images/H.png" />
+  <link rel="stylesheet" href="checkout.css" />
+</head>
+<body>
+  <header>
+    <h1>Checkout</h1>
+  </header>
+
+  <main class="checkout-container">
+    <div class="order-summary">
+      <h2>Your Order</h2>
+      <div id="order-items"></div>
+      <h3 id="order-total">Total: ₹0</h3>
+    </div>
+
+    <div class="billing-info">
+      <h2>Billing Information</h2>
+      <form id="checkout-form">
+        <label for="name">Full Name</label>
+        <input type="text" id="name" required />
+
+        <label for="email">Email</label>
+        <input type="email" id="email" required />
+
+        <label for="address">Shipping Address</label>
+        <textarea id="address" rows="4" required></textarea>
+
+        <label for="payment-method">Payment Method</label>
+        <select id="payment-method">
+          <option value="credit-card">Credit Card</option>
+          <option value="upi">UPI</option>
+        </select>
+
+        <button type="submit" class="checkout-btn">Place Order</button>
+      </form>
+    </div>
+  </main>
+
+  <script src="checkout.js"></script>
+  
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-section">
+        <h2>The Handmade Store</h2>
+        <p class="tagline">Handmade with heart, from our hands to yours.</p>
+      </div>
+      <div class="footer-section">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Shop</a></li>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h3>Customer Service</h3>
+        <ul>
+          <li><a href="#">Shipping & Returns</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms & Conditions</a></li>
+          <li><a href="#">FAQs</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h3>Stay in Touch</h3>
+        <form class="newsletter">
+          <input type="email" placeholder="Your email" />
+          <button type="submit">Subscribe</button>
+        </form>
+        <div class="social-icons">
+          <a href="#"><img src="images/insta-removebg-preview.png" alt="Instagram" /></a>
+          <a href="#"><img src="images/yt.png" alt="Pinterest" /></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 The Handmade Store. All rights reserved.</p>
+      <div class="payment-icons">
+        <img src="images/vissa.png" alt="Visa" />
+        <img src="images/card.png" alt="Mastercard" />
+        <img src="images/upi.png" alt="UPI" />
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
